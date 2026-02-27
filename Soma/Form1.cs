@@ -36,10 +36,31 @@ namespace Soma
         {
             int num1;
             int num2;
-            num1 = int.Parse(textBox1.Text);
-            num2 = int.Parse(textBox2.Text);
+            num1 = int.Parse(textBox1.Text); //Converte conteudo vindo de string para INT 
+            num2 = Convert.ToInt32(textBox2.Text); //Converte de vários tipos para INT
             int soma = num1 + num2;
-            textBox3.Text = num1 + " + " + num2 + " = " + soma;
+            label4.Text = num1 + " + " + num2 + " = " + soma;
+
+            //elemento.Text = variavel.ToString(); (Converte para String, ideal para EXIBIR
+            //Outras conversões
+            //double V = double.Parse(elemento.text);
+            //OU double V = Convert.ToDouble(elemento.text)
+            //Essa logica tambem funciona em Booelan E char, trocando apenas o que vem após o "Convert.To".
+
+            //OPERADORES ARITIMÉTICOS
+            // + Adição
+            // - Subtração
+            //* Multiplicação
+            // / Divisão
+            // % Resto da divisão
+
+            //OPERADORES RELACIONAIS
+            // > Maior que
+            // >= Maior ou igual a
+            // < Menor que
+            // <= Menor ou igual a
+            // == Igual a
+            // != Diferente de
 
 
         }
@@ -58,7 +79,12 @@ namespace Soma
         {
             textBox1.Clear();
             textBox2.Clear();
-            textBox3.Clear();
+            label4.Text = string.Empty;
+        }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
